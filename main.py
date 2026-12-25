@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 """
 Akıllı Sporcu Kart Ligi Simülasyonu – Giriş Noktası
-Kocaeli Sağlık ve Teknoloji Üniversitesi – Programlama Lab 2 – Proje 1
 
 Gereksinimler:
     pip install PyQt5
