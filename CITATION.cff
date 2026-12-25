@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Bu projeye atıf yaparken lütfen aşağıdaki bilgileri kullanın. / Please cite this project as below."
+type: software
+title: "Card-Game"
+authors:
+  - family-names: "Yağmur"
+    given-names: "Alperen"
+    alias: "Nereplaa"
+repository-code: "https://github.com/Nereplaa/Card-Game"
+license-url: "https://github.com/Nereplaa/Card-Game/blob/master/LICENSE"
